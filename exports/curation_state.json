@@ -8623,8 +8623,8 @@
       "error": "Recipe 1 contains weakly supported ingredients: 냉동 스파이티면, 굴소스, 토메이러 소스, 스파게티 면, 토마토 소스"
     },
     "fFuWQXEbxm4": {
-      "attempts": 3,
-      "updated_at": "2026-11-29T12:14:06+00:00",
+      "attempts": 4,
+      "updated_at": "2026-11-29T12:18:21+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
       "error": "Recipe 1 contains weakly supported ingredients: 카레소스, 불닭볶음면, 청양고추"
