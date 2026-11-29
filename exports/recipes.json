@@ -149386,5 +149386,101 @@
       "획 이번에는 식용 넉넉히 둘러주고 대파 반대와 양파 반개를 놓고 검뭇한 부분이 볼 때까지 볶아 줍니다.",
       "인자물이 다 쫄아들고 불이 맛있게 익을 때까지 푹 끓여주다가 전꾸지 한줌 넣고 한번 섞아주고 참기름 백방울과 통깨 맞춰서 뿌려주면 매콤만 굴당면 볶음이 완성됩니다."
     ]
+  },
+  {
+    "video_id": "fFuWQXEbxm4",
+    "name": "아직 안 알려진 역대급 대존맛 조합",
+    "summary": null,
+    "servings": null,
+    "prep_minutes": null,
+    "cook_minutes": null,
+    "confidence": 1.0,
+    "needs_review": true,
+    "source_kind": "caption",
+    "source_url": "https://www.youtube.com/watch?v=fFuWQXEbxm4",
+    "published_at": null,
+    "video_title": "아직 안 알려진 역대급 대존맛 조합",
+    "ingredients": [
+      {
+        "position": 1,
+        "section": "자막 추정",
+        "name": "소시지",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "소시지"
+      },
+      {
+        "position": 2,
+        "section": "자막 추정",
+        "name": "양파",
+        "amount": "한",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "양파 한"
+      },
+      {
+        "position": 3,
+        "section": "자막 추정",
+        "name": "청양고추",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "청양고추"
+      },
+      {
+        "position": 4,
+        "section": "자막 추정",
+        "name": "고추",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "고추"
+      },
+      {
+        "position": 5,
+        "section": "자막 추정",
+        "name": "라면",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "라면"
+      },
+      {
+        "position": 6,
+        "section": "자막 추정",
+        "name": "치즈",
+        "amount": "한",
+        "unit": "장",
+        "note": "자막에서 자동 추정",
+        "raw_text": "치즈 한 장"
+      },
+      {
+        "position": 7,
+        "section": "자막 추정",
+        "name": "우유",
+        "amount": "두",
+        "unit": "컵",
+        "note": "자막에서 자동 추정",
+        "raw_text": "우유 두 컵"
+      },
+      {
+        "position": 8,
+        "section": "자막 추정",
+        "name": "물",
+        "amount": "한",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "물 한"
+      }
+    ],
+    "steps": [
+      "[음악] 먼저 편에 식용력 넉넉히 눌러 준 뒤에 본인이 가지고 있는 적당한 크기의 소세돼지를 먹을만큼만 올려주고 진한 갈색빛이지 뛸 때까지 기름에 튀기듯이 볶아 줍니다.",
+      "맛있게 벌어진 소세지는 다 빼주고 그대로 양파 반개를 썰어서 올리고 양파도 역시 진한 발색빛이지 띄게 볶아 주다가 물m를 부어줍니다.",
+      "진짜 카구리와 불닭 볶고면을 준비해 주고 면과 액상 스프, 구만 스프까지 한 번에 다 놓고 면이 익을 때까지 푹 끓여 줍니다.",
+      "이거 역대급 라면 조합이니 꼭 뒤져 보이소 크림 진짜 뭔가 불닭 볶으면을 준비해주고 식용류 두은 편에 프랑크 소대질를 굴려가면서 맛있게 구워 준 뒤에 빼주고 곧바로 물 한 컵과 우유를 두 컵 부어 줍니다.",
+      "[웃음] 그러고 면두 개와 들어 있는 풀만 스프 액상 스프는 다 놓고 면이 익을 때까지 푹 끓여 줍니다.",
+      "막 이하면 넣은 우유가 자연스럽게 꾸덕한 소스 느낌으로 바뀔 겁니다."
+    ]
   }
 ]
