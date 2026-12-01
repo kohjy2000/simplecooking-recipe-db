@@ -8630,8 +8630,8 @@
       "error": "Recipe 1 contains weakly supported ingredients: 카레소스, 불닭볶음면, 청양고추"
     },
     "EPV94ewozd8": {
-      "attempts": 3,
-      "updated_at": "2026-12-01T21:44:43+00:00",
+      "attempts": 4,
+      "updated_at": "2026-12-01T21:53:49+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
       "error": "Recipe 1 has fewer than two ingredients"
