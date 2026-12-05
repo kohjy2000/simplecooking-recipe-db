@@ -8637,19 +8637,18 @@
       "error": "Recipe 1 has fewer than two ingredients"
     },
     "0L25WD8X5Ac": {
-      "attempts": 1,
-      "updated_at": "2026-12-05T12:07:51+00:00",
+      "attempts": 2,
+      "updated_at": "2026-12-05T12:13:36+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
-      "error": "Recipe 1 contains weakly supported ingredients: 양파, 밀크, 체다 치즈"
+      "error": "Recipe 1 contains weakly supported ingredients: 비엔나 소시지, 양파, 밀크, 냉동 우동면, 고추장"
     },
     "p-aeaZ8wfTA": {
-      "attempts": 1,
-      "updated_at": "2026-12-05T12:06:24+00:00",
+      "attempts": 2,
+      "updated_at": "2026-12-05T12:11:57+00:00",
       "model": "qwen2.5:3b",
-      "source_warning": "er or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | ERROR: [youtube] p-aeaZ8wfTA: This video is unavailable. Error code: 152 - 18 | Invidious fallback failed: https://yt.chocolatemoo53.com: HTTP fetch failed for yt.chocolatemoo53.com: HTTP Error 403: Forbidden",
       "status": "failed",
-      "error": "No usable caption or detailed video description was available"
+      "error": "Recipe 1 contains weakly supported ingredients: 마늘, 꼬추가루, 진간장, 메르치전, 치킨"
     }
   }
 }
