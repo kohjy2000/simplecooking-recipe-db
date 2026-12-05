@@ -8644,8 +8644,8 @@
       "error": "Recipe 1 contains weakly supported ingredients: 비엔나 소시지, 양파, 밀크, 냉동 우동면, 고추장"
     },
     "p-aeaZ8wfTA": {
-      "attempts": 2,
-      "updated_at": "2026-12-05T12:11:57+00:00",
+      "attempts": 3,
+      "updated_at": "2026-12-05T12:16:52+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
       "error": "Recipe 1 contains weakly supported ingredients: 마늘, 꼬추가루, 진간장, 메르치전, 치킨"
