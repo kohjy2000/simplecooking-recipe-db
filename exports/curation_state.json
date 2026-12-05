@@ -8637,11 +8637,11 @@
       "error": "Recipe 1 has fewer than two ingredients"
     },
     "0L25WD8X5Ac": {
-      "attempts": 3,
-      "updated_at": "2026-12-05T12:23:59+00:00",
+      "attempts": 4,
+      "updated_at": "2026-12-05T12:28:27+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
-      "error": "Recipe 1 contains weakly supported ingredients: 비엔나 소시지, 양파, 밀크, 냉동 우동면, 고추장"
+      "error": "Recipe 1 contains weakly supported ingredients: 양파, 밀크, 체다 치즈"
     },
     "p-aeaZ8wfTA": {
       "attempts": 4,
