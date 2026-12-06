@@ -149969,5 +149969,98 @@
       "여기서 저만의 노하우 하나를 알려 드리자면 밥이 누룽지 될 때처럼 바닥에 깔린 양파에서 구수한 탄 냄새가 살짝 올라올 때까지 끓여주면 이거 진짜 맛돌이 되는 겁니다.",
       "마지막으로 청양고추 하나도 썰어서 올려주면 고기 없어도 완벽한 두구 조조림이 완성됩니다."
     ]
+  },
+  {
+    "video_id": "LtdzIx04ud8",
+    "name": "이거 너무 맛있어서 요즘 매일 먹습니다.",
+    "summary": null,
+    "servings": null,
+    "prep_minutes": null,
+    "cook_minutes": null,
+    "confidence": 0.84,
+    "needs_review": false,
+    "source_kind": "caption",
+    "source_url": "https://www.youtube.com/watch?v=LtdzIx04ud8",
+    "published_at": null,
+    "video_title": "이거 너무 맛있어서 요즘 매일 먹습니다.",
+    "ingredients": [
+      {
+        "position": 1,
+        "section": "자막 추정",
+        "name": "스파게티면",
+        "amount": "한",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "스파게티면 한"
+      },
+      {
+        "position": 2,
+        "section": "자막 추정",
+        "name": "계란",
+        "amount": "한",
+        "unit": "스푼",
+        "note": "자막에서 자동 추정",
+        "raw_text": "계란 한 스푼"
+      },
+      {
+        "position": 3,
+        "section": "자막 추정",
+        "name": "파스타",
+        "amount": "조",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "파스타 조"
+      },
+      {
+        "position": 4,
+        "section": "자막 추정",
+        "name": "밥",
+        "amount": "한",
+        "unit": "공기",
+        "note": "자막에서 자동 추정",
+        "raw_text": "밥 한 공기"
+      },
+      {
+        "position": 5,
+        "section": "자막 추정",
+        "name": "간장",
+        "amount": "한",
+        "unit": "스푼",
+        "note": "자막에서 자동 추정",
+        "raw_text": "간장 한 스푼"
+      },
+      {
+        "position": 6,
+        "section": "자막 추정",
+        "name": "참기름",
+        "amount": "한",
+        "unit": "스푼",
+        "note": "자막에서 자동 추정",
+        "raw_text": "참기름 한 스푼"
+      },
+      {
+        "position": 7,
+        "section": "자막 추정",
+        "name": "설탕",
+        "amount": "반",
+        "unit": "스푼",
+        "note": "자막에서 자동 추정",
+        "raw_text": "설탕 반 스푼"
+      },
+      {
+        "position": 8,
+        "section": "자막 추정",
+        "name": "치즈",
+        "amount": "금",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "치즈 금"
+      }
+    ],
+    "steps": [
+      "[음악] 먼저 발발 끓는물에 냉동 스파게이트면 하나를 1분만 삶아가 면사리를 준비해 줍니다.",
+      "진짜 조미김 두봉을 준비해주고 잘게 뽀아가 탈탈 털어 넣어 줍니다.탈탈 >> 이때 더 맛있게 먹는 꿀팁은 이렇게 김에 명란이 붙어 있는 명란김을 사용하면 진짜 맛돌이 되는 겁니다.",
+      "여기에 계란 노른자와 진간장 한 스푼, 설탕 반 스푼, 참기름 한 스푼, 총깨 200를 잘게 부셔서 놓고 골고를 싸 준 뒤에 삶아둔 스파게티면 놓고 한 번 더 싸주면 SNS에서 핫타한 김 파스타가 완성됩니다."
+    ]
   }
 ]
