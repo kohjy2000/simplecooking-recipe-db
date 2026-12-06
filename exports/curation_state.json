@@ -8651,11 +8651,11 @@
       "error": "Recipe 1 contains weakly supported ingredients: 마늘, 메르치전, 치킨"
     },
     "LtdzIx04ud8": {
-      "attempts": 3,
-      "updated_at": "2026-12-06T12:14:52+00:00",
+      "attempts": 4,
+      "updated_at": "2026-12-06T12:23:41+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
-      "error": "Recipe 1 contains weakly supported ingredients: 냉동 스파게이트면, 계란 노른자, 진간장, 총깨"
+      "error": "Recipe 1 must have between 2 and 10 steps"
     }
   }
 }
