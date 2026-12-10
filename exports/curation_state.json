@@ -8658,15 +8658,15 @@
       "error": "Recipe 1 must have between 2 and 10 steps"
     },
     "MjJlWAYtVso": {
-      "attempts": 3,
-      "updated_at": "2026-12-10T18:47:46+00:00",
+      "attempts": 4,
+      "updated_at": "2026-12-10T19:10:05+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
-      "error": "Recipe 1 contains weakly supported ingredients: 다진 마늘, 양파, 고춧가루, 굴소스, 진간장"
+      "error": "Recipe 1 must have between 2 and 10 steps"
     },
     "iTXPd4VEChE": {
-      "attempts": 3,
-      "updated_at": "2026-12-10T18:59:28+00:00",
+      "attempts": 4,
+      "updated_at": "2026-12-10T19:08:17+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
       "error": "Recipe 1 must have between 2 and 10 steps"
