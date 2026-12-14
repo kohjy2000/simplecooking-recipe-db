@@ -8672,15 +8672,15 @@
       "error": "Recipe 1 must have between 2 and 10 steps"
     },
     "UgPIAOeL0IE": {
-      "attempts": 1,
-      "updated_at": "2026-12-14T19:32:10+00:00",
+      "attempts": 2,
+      "updated_at": "2026-12-14T19:48:12+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
       "error": "Recipe 1 contains weakly supported ingredients: 진간장, 고추장, 다진 마늘, 치킨스톡, 당면 사리"
     },
     "rHwn0K9HJpc": {
-      "attempts": 1,
-      "updated_at": "2026-12-14T19:40:46+00:00",
+      "attempts": 2,
+      "updated_at": "2026-12-14T19:47:47+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
       "error": "Recipe 1 must have between 2 and 10 steps"
