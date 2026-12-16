@@ -8688,11 +8688,11 @@
       "source_warning": "/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U | ERROR: [youtube] rHwn0K9HJpc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U | Invidious fallback failed: https://yt.chocolatemoo53.com: HTTP fetch failed for yt.chocolatemoo53.com: HTTP Error 403: Forbidden"
     },
     "c5MkEMt2bM4": {
-      "attempts": 3,
-      "updated_at": "2026-12-16T14:52:58+00:00",
+      "attempts": 4,
+      "updated_at": "2026-12-16T15:01:58+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
-      "error": "Recipe 1 contains weakly supported ingredients: 고추장, 꼬추가루, 진간장, 다지마늘"
+      "error": "Recipe 1 must have between 2 and 10 steps"
     }
   }
 }
