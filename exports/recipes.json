@@ -150729,5 +150729,88 @@
       "휙 인자 삶은 소면위로 적당히 올려주고 역시 대패 산열사로 올려서 마지막으로 후추만 뿌려주면 남자한테 그렇게 좋다는 초간단 부추 비빔곡가 완성됩니다.",
       "골고로 잘 섞어 가지고 대패 삼겹살에 싸우면 진짜 맛있으니 꼭 한번 만들어 보이소."
     ]
+  },
+  {
+    "video_id": "df9suDCGDmE",
+    "name": "요즘 쩝쩝박사님들 진짜 미쳤네요.",
+    "summary": null,
+    "servings": null,
+    "prep_minutes": null,
+    "cook_minutes": null,
+    "confidence": 0.76,
+    "needs_review": true,
+    "source_kind": "caption",
+    "source_url": "https://www.youtube.com/watch?v=df9suDCGDmE",
+    "published_at": null,
+    "video_title": "요즘 쩝쩝박사님들 진짜 미쳤네요.",
+    "ingredients": [
+      {
+        "position": 1,
+        "section": "자막 추정",
+        "name": "소시지",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "소시지"
+      },
+      {
+        "position": 2,
+        "section": "자막 추정",
+        "name": "대파",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "대파"
+      },
+      {
+        "position": 3,
+        "section": "자막 추정",
+        "name": "콘",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "콘"
+      },
+      {
+        "position": 4,
+        "section": "자막 추정",
+        "name": "마요네즈",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "마요네즈"
+      },
+      {
+        "position": 5,
+        "section": "자막 추정",
+        "name": "케첩",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "케첩"
+      },
+      {
+        "position": 6,
+        "section": "자막 추정",
+        "name": "치즈",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "치즈"
+      },
+      {
+        "position": 7,
+        "section": "자막 추정",
+        "name": "물",
+        "amount": "두",
+        "unit": "스푼",
+        "note": "자막에서 자동 추정",
+        "raw_text": "물 두 스푼"
+      }
+    ],
+    "steps": [
+      "이번에는 빠삭하게 잘 구워진 파라타에 토메 소스 얇게 펴발라주고 스트콘 모자레스 치즈 올려가 치즈만 살짝 녹여주면 빠삭하고 진짜 맛있는 피자빵이 되고 바라타에 소시지 하나 올리고 체다 치즈에 케첩 마요네즈 쭉 짜 준 뒤에 에어프라이어 8분만 돌려주면 빠삭한 소세지 빵까지 완성됩니다.",
+      "이번에는 파라타 앞뒤로 바삭하게 구워가 빼주고 오뚜기 사분가에 한 백 싹 구워가 토메로 소스 두 스푼 물 두 스푼 넣고 한번 대파 준 뒤에 구워둔 파라타 올려주면 막 남았을 때가 절로 나올 겁니다."
+    ]
   }
 ]
