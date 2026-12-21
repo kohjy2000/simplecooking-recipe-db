@@ -150812,5 +150812,103 @@
       "이번에는 빠삭하게 잘 구워진 파라타에 토메 소스 얇게 펴발라주고 스트콘 모자레스 치즈 올려가 치즈만 살짝 녹여주면 빠삭하고 진짜 맛있는 피자빵이 되고 바라타에 소시지 하나 올리고 체다 치즈에 케첩 마요네즈 쭉 짜 준 뒤에 에어프라이어 8분만 돌려주면 빠삭한 소세지 빵까지 완성됩니다.",
       "이번에는 파라타 앞뒤로 바삭하게 구워가 빼주고 오뚜기 사분가에 한 백 싹 구워가 토메로 소스 두 스푼 물 두 스푼 넣고 한번 대파 준 뒤에 구워둔 파라타 올려주면 막 남았을 때가 절로 나올 겁니다."
     ]
+  },
+  {
+    "video_id": "QbXmcGKCF5I",
+    "name": "잘 모르는 의외의 조합인데 진짜 맛있습니다.",
+    "summary": null,
+    "servings": null,
+    "prep_minutes": null,
+    "cook_minutes": null,
+    "confidence": 1.0,
+    "needs_review": true,
+    "source_kind": "caption",
+    "source_url": "https://www.youtube.com/watch?v=QbXmcGKCF5I",
+    "published_at": null,
+    "video_title": "잘 모르는 의외의 조합인데 진짜 맛있습니다.",
+    "ingredients": [
+      {
+        "position": 1,
+        "section": "자막 추정",
+        "name": "삼겹살",
+        "amount": "한",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "삼겹살 한"
+      },
+      {
+        "position": 2,
+        "section": "자막 추정",
+        "name": "대파",
+        "amount": "두",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "대파 두"
+      },
+      {
+        "position": 3,
+        "section": "자막 추정",
+        "name": "고추",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "고추"
+      },
+      {
+        "position": 4,
+        "section": "자막 추정",
+        "name": "배",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "배"
+      },
+      {
+        "position": 5,
+        "section": "자막 추정",
+        "name": "라면",
+        "amount": "조",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "라면 조"
+      },
+      {
+        "position": 6,
+        "section": "자막 추정",
+        "name": "소금",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "소금"
+      },
+      {
+        "position": 7,
+        "section": "자막 추정",
+        "name": "우유",
+        "amount": "한",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "우유 한"
+      },
+      {
+        "position": 8,
+        "section": "자막 추정",
+        "name": "물",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "물"
+      }
+    ],
+    "steps": [
+      "팬에 대패 상살 15g과 땅파개를 짜장면스럽게 썰어서 올려주고 전체적으로 갈색빛이지 뛸 때까지 구워 준 뒤에 태배 삼겹살만 따로 빼줍니다.",
+      "인자 우유 두꺼 한 컵을 부어주고 오늘은 까르보 불닭과 4천짜 바게티를 준비해 준 뒤에 면과 스프 그대로 다 넣어 줍니다.",
+      "인자 면이 익을 때까지 5분간 푹 끓여주면 됩니다.",
+      "펼치 이번에는 삼겹살 300g에 소금 간하고 바로 집어서 먹어도 될 정도로 구워 줍니다.",
+      "찌글찌글 인자 불을 완전히 꺼주고 와 화면을 끊어 꼬춧가루를 숟가락 풍평하게 세서품과 맵한 땡초 대여섯 개를 씹히는 맛이 있게 금지막하게 썰어서 놓고 펜에 남아 있는 열기로 골고를 섞어 주면서 맛있는 고추 기름까지 만들어 줍니다.",
+      ">> 섞어 섞어.",
+      ">> 그러고 한쪽에는 짜파게티 두 개를 맛있게 끓여 주시면 됩니다.",
+      ">> 먹을 먹글 >> 인자 두 개를 합쳐주고 짜파게티의 조미까지 둘러 준 뒤에 골고를 섞아주면 삼겹살이 추가된 4천짜파게티가 완성됩니다."
+    ]
   }
 ]
