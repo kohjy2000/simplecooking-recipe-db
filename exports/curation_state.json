@@ -8702,11 +8702,11 @@
       "error": "Recipe 1 has fewer than two ingredients"
     },
     "QbXmcGKCF5I": {
-      "attempts": 1,
-      "updated_at": "2026-12-21T10:45:18+00:00",
+      "attempts": 2,
+      "updated_at": "2026-12-21T10:58:00+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
-      "error": "Recipe 1 contains weakly supported ingredients: 땅파, 꿀"
+      "error": "Recipe 1 must have between 2 and 10 steps"
     }
   }
 }
