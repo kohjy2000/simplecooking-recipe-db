@@ -8714,6 +8714,14 @@
       "model": "qwen2.5:3b",
       "status": "failed",
       "error": "Recipe 1 contains weakly supported ingredients: 통삼겹살"
+    },
+    "IZqXbfnOFsw": {
+      "attempts": 1,
+      "updated_at": "2026-12-25T10:43:11+00:00",
+      "model": "qwen2.5:3b",
+      "source_warning": "er or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies | ERROR: [youtube] IZqXbfnOFsw: This video is unavailable. Error code: 152 - 18 | Invidious fallback failed: https://yt.chocolatemoo53.com: HTTP fetch failed for yt.chocolatemoo53.com: HTTP Error 403: Forbidden",
+      "status": "failed",
+      "error": "No usable caption or detailed video description was available"
     }
   }
 }
