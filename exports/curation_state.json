@@ -8737,12 +8737,11 @@
       "error": "Recipe 1 contains weakly supported ingredients: 식용유, 냉동 새우, 다신마늘, 우유, 치킨 스톡"
     },
     "IuAT7xyymJo": {
-      "attempts": 3,
-      "updated_at": "2026-12-29T11:20:03+00:00",
+      "attempts": 4,
+      "updated_at": "2026-12-29T11:24:25+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
-      "error": "No usable caption or detailed video description was available",
-      "source_warning": "/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U | ERROR: [youtube] IuAT7xyymJo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U | Invidious fallback failed: https://yt.chocolatemoo53.com: HTTP fetch failed for yt.chocolatemoo53.com: HTTP Error 403: Forbidden"
+      "error": "Recipe 1 contains weakly supported ingredients: 식용유, 냉동 새우, 다신마늘, 우유, 치킨 스톡"
     }
   }
 }
