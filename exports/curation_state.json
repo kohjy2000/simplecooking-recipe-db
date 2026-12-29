@@ -8735,6 +8735,13 @@
       "model": "qwen2.5:3b",
       "status": "failed",
       "error": "Recipe 1 contains weakly supported ingredients: 식용유, 냉동 새우, 다신마늘, 우유, 치킨 스톡"
+    },
+    "IuAT7xyymJo": {
+      "attempts": 1,
+      "updated_at": "2026-12-29T11:12:07+00:00",
+      "model": "qwen2.5:3b",
+      "status": "failed",
+      "error": "Recipe 1 contains weakly supported ingredients: 식용유, 냉동 새우, 다신마늘, 우유, 치킨 스톡"
     }
   }
 }
