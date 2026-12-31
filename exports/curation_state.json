@@ -8744,11 +8744,11 @@
       "error": "Recipe 1 contains weakly supported ingredients: 식용유, 냉동 새우, 다신마늘, 우유, 치킨 스톡"
     },
     "_BhOjRyen7A": {
-      "attempts": 1,
-      "updated_at": "2026-12-31T11:16:33+00:00",
+      "attempts": 2,
+      "updated_at": "2026-12-31T11:19:42+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
-      "error": "Recipe 2 must have between 2 and 10 steps"
+      "error": "Recipe 2 contains weakly supported ingredients: 통삼겹살"
     }
   }
 }
