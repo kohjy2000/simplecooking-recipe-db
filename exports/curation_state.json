@@ -8751,8 +8751,8 @@
       "error": "Recipe 2 contains weakly supported ingredients: 통삼겹살, 소불고기 양념"
     },
     "qGwryNzcmkg": {
-      "attempts": 1,
-      "updated_at": "2027-01-01T11:21:30+00:00",
+      "attempts": 2,
+      "updated_at": "2027-01-01T11:29:56+00:00",
       "model": "qwen2.5:3b",
       "status": "failed",
       "error": "Recipe 1 must have between 2 and 10 steps"
