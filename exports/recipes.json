@@ -151612,5 +151612,110 @@
       ">> 여기에 물 두껍는 이렇게 생긴 소불고기 양념을 좋은 거 반품 넣고 진간장 두 스푼을 추가로 넣어주면 양념 끝입니다.",
       "인자 뚜껑 넣고 30분간 푹 끓여주다가 삼겹살이 부드럽게 익었으면 삶은 계란 두를 넣고 물을 마저 쫄여주면 끝입니다."
     ]
+  },
+  {
+    "video_id": "qGwryNzcmkg",
+    "name": "평생 먹어본 떡국 중에 가장 맛있습니다.",
+    "summary": null,
+    "servings": null,
+    "prep_minutes": null,
+    "cook_minutes": null,
+    "confidence": 1.0,
+    "needs_review": true,
+    "source_kind": "caption",
+    "source_url": "https://www.youtube.com/watch?v=qGwryNzcmkg",
+    "published_at": null,
+    "video_title": "평생 먹어본 떡국 중에 가장 맛있습니다.",
+    "ingredients": [
+      {
+        "position": 1,
+        "section": "자막 추정",
+        "name": "소고기",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "소고기"
+      },
+      {
+        "position": 2,
+        "section": "자막 추정",
+        "name": "계란",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "계란"
+      },
+      {
+        "position": 3,
+        "section": "자막 추정",
+        "name": "대파",
+        "amount": "한",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "대파 한"
+      },
+      {
+        "position": 4,
+        "section": "자막 추정",
+        "name": "배",
+        "amount": "한",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "배 한"
+      },
+      {
+        "position": 5,
+        "section": "자막 추정",
+        "name": "떡",
+        "amount": "2",
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "떡 2"
+      },
+      {
+        "position": 6,
+        "section": "자막 추정",
+        "name": "후추",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "후추"
+      },
+      {
+        "position": 7,
+        "section": "자막 추정",
+        "name": "우유",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "우유"
+      },
+      {
+        "position": 8,
+        "section": "자막 추정",
+        "name": "물",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "물"
+      },
+      {
+        "position": 9,
+        "section": "자막 추정",
+        "name": "육수",
+        "amount": null,
+        "unit": null,
+        "note": "자막에서 자동 추정",
+        "raw_text": "육수"
+      }
+    ],
+    "steps": [
+      "갈비탕에 우유를 넣으면 맛있는 떡국을 만들 수 있다는 뚝딱의 형과 재밌는 영상을 보고 할머을 얻어 더 쉽게 한번 만들어봤습니다.",
+      "[음악] 먼저 갈비탕 한 팩을 그대로 싹 꾸주고 밀크컵을 넣어 줍니다.",
+      ">> 여기에 떡꼭 크게 두 준과 메르시트 한 스푼을 넣어가 간을 맞춰 줍니다.",
+      "인자 떡이 익을 때까지 2, 3분간 더 끓여 주다가 계란 두화를 달 풀어가 둘러주고 대파 반대를 자게썰어 듬뿍 넣고 후추도 한번 뿌려주면 사골 국물보다 백배 더 진하고 고소한 떡국이 완성됩니다.",
+      "만약 갈비탕이 없다면 핵 물m에 물이 발발 끓기 시작하면 냉존만도 대여섯 개와 떡국떡을 한 줄 가득 넣어 줍니다.",
+      "인자푹 끓여주다가 계란물 넣고 대파를 대충 가위로 썰어서 넣어주고 한 번 더 끓여 준 뒤에 후추만 뿌려주면 따로 육수를 울어내지 않아도 깊은 맛을 느낄 수 있는 떡만두국기 완성됩니다."
+    ]
   }
 ]
